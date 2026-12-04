@@ -1128,6 +1128,11 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .cy-br-ic{grid-template-rows:1fr auto!important;align-content:stretch!important}
 .cy-br-ic img{align-self:center}
 .cy-pal-g:first-child .cy-sw span{min-height:clamp(86px,8vw,110px)!important}
+.contact h2{color:var(--lime);text-shadow:2px 0 #0b0b0b,-2px 0 #0b0b0b,0 2px #0b0b0b,0 -2px #0b0b0b,1.4px 1.4px #0b0b0b,-1.4px 1.4px #0b0b0b,1.4px -1.4px #0b0b0b,-1.4px -1.4px #0b0b0b}
+.mail-copy{position:relative}
+.mail-copy::after{content:"클릭하면 복사";position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,4px);padding:6px 10px;border-radius:8px;background:#0b0b0b;color:#fff;font-size:12px;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.mail-copy:hover::after{opacity:1;transform:translate(-50%,0)}
+.mail-copy.copied::after{content:"복사되었습니다 ✓";opacity:1;transform:translate(-50%,0)}
 </style>
 </head>
 <body>
@@ -1213,7 +1218,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <h2>Let's talk.</h2>
     <p>함께 일할 기회를 기다리고 있습니다.</p>
     <div class="links">
-      <a href="mailto:dbswl0467@naver.com">dbswl0467@naver.com</a>
+      <a href="mailto:dbswl0467@naver.com" class="mail-copy" data-mail="dbswl0467@naver.com" title="클릭하면 메일 주소가 복사됩니다"><span>dbswl0467@naver.com</span></a>
       <a href="#profile">이력 보기 ↑</a>
     </div>
   </section>
@@ -2063,6 +2068,16 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && detail.classList.co
 cards();
 route();
 }
+</script>
+<script>
+document.querySelectorAll('.mail-copy').forEach(function(a){
+  a.addEventListener('click',function(e){
+    e.preventDefault();var m=a.dataset.mail;
+    function done(){a.classList.add('copied');clearTimeout(a._t);a._t=setTimeout(function(){a.classList.remove('copied')},1800)}
+    function fb(){var t=document.createElement('textarea');t.value=m;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove();done()}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(done,fb)}else fb();
+  });
+});
 </script>
 </body>
 </html>
