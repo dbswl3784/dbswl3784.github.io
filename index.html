@@ -718,7 +718,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .cy-diff ol{list-style:none;counter-reset:d;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,18px)}
 .cy-diff li{counter-increment:d;padding:clamp(20px,2.4vw,30px);border-radius:22px;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.05);transition:transform .35s,box-shadow .35s}
 .cy-diff li::before{content:counter(d,decimal-leading-zero);display:block;margin-bottom:14px;font-size:13px;font-weight:700;color:var(--pk)}
-.cy-diff li:nth-child(3){background:var(--pk);color:#fff}.cy-diff li:nth-child(3)::before,.cy-diff li:nth-child(3) p{color:#fff}
+.cy-diff li:nth-child(1){background:var(--pk);color:#fff}.cy-diff li:nth-child(1)::before,.cy-diff li:nth-child(1) p{color:#fff}
 .cy-diff li:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(240,159,175,.25)}
 .cy-diff li b{font-size:clamp(16px,1.5vw,19px)}
 .cy-diff li p{margin:8px 0 0;font-size:14px;line-height:1.6;color:#777}
@@ -746,7 +746,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 @media (max-width:860px){
   .cy-hero,.cy-f,.cy-ds-grid{grid-template-columns:1fr}
   .cy-f-r .cy-f-ph{order:0}
-  .cy-tg ul{grid-template-columns:1fr 1fr}.cy-diff ol{grid-template-columns:1fr 1fr}
+  .cy-tg ul{grid-template-columns:1fr 1fr}.cy-diff ol{grid-template-columns:1fr}
 }
 @media (max-width:560px){.cy-prob-row,.cy-tg ul,.cy-diff ol{grid-template-columns:1fr}.cy-sw{grid-template-columns:repeat(3,1fr)}.cy-flow span{padding:10px 14px;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.cy-hero-ph .cyp-s,.cy-ping,.cy-pin,.cy-flow i{animation:none}.cy-tl li{opacity:1;transform:none}}
@@ -1121,6 +1121,13 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sk-vids figure{margin:0}
 .sk-vids figcaption{margin-top:12px;font-size:14px;color:var(--gray)}
 @media (max-width:700px){.sk-vids{grid-template-columns:1fr}}
+/* cy brand align */
+.cy-br-mid{grid-auto-rows:1fr}
+.cy-br-t{grid-template-rows:1fr auto!important;align-content:stretch!important}
+.cy-br-t img,.cy-br-t .cy-br-logo{height:clamp(96px,10vw,140px)!important;width:auto!important;max-width:80%;object-fit:contain;align-self:center}
+.cy-br-ic{grid-template-rows:1fr auto!important;align-content:stretch!important}
+.cy-br-ic img{align-self:center}
+.cy-pal-g:first-child .cy-sw span{min-height:clamp(86px,8vw,110px)!important}
 </style>
 </head>
 <body>
@@ -1472,16 +1479,6 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <p class="cy-sol rv">게시물과 코스가 1:1로 연결되어 <b>구경만 하는 콘텐츠</b>가 아니라 <b>그대로 따라갈 수 있는 콘텐츠</b>가 되고,<br>모든 데이터는 개인이 아닌 커플 단위로 쌓여 둘이 함께 쓰는 하나의 공간이 됩니다.</p>
   </section>
 
-  <section class="cy-sec cy-tg">
-    <p class="cy-k rv">Target</p>
-    <ul>
-      <li class="rv"><b>계획형 커플</b>데이트 코스를 직접 짜는 걸 즐기는</li>
-      <li class="rv"><b>기록형 커플</b>다녀온 데이트를 사진과 함께 남기고 싶은</li>
-      <li class="rv"><b>탐색형 커플</b>다른 커플의 코스를 참고하고 싶은</li>
-      <li class="rv"><b>바쁜 커플</b>장거리 · 바쁜 일상 속 우리만의 기록 공간이 필요한</li>
-    </ul>
-  </section>
-
   <section class="cy-sec cy-feat">
     <p class="cy-k rv">Key Features</p>
 
@@ -1550,12 +1547,9 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <p class="cy-k rv">Differentiation</p>
     <h2 class="rv">커플여지도만의 차별화 포인트</h2>
     <ol>
-      <li class="rv"><b>게시물 ↔ 코스 1:1 연결</b><p>보는 콘텐츠가 아니라 따라갈 수 있는 콘텐츠</p></li>
-      <li class="rv"><b>다른 커플의 코스를 내 코스로</b><p>추천과 제작이 끊기지 않고 하나로 이어지는 흐름</p></li>
-      <li class="rv"><b>코스 아카이빙</b><p>날짜와 D+로 쌓이는 우리만의 데이트 연대기</p></li>
-      <li class="rv"><b>커플 단위 계정</b><p>초대코드로 연결된 둘만의 하나의 공간</p></li>
-      <li class="rv"><b>기록의 세 갈래</b><p>관심 코스 → 가고 싶은 곳 → 가본 곳으로 이어지는 기록</p></li>
-      <li class="rv"><b>D-day 중심 UX</b><p>모든 주요 화면 상단에서 느껴지는 함께한 시간</p></li>
+      <li class="rv"><b>코스 아카이빙</b><p>날짜와 D+로 쌓이는 우리만의 데이트 연대기입니다.</p></li>
+      <li class="rv"><b>따라갈 수 있는 게시물</b><p>보고 지나가는 SNS와 달리, 코스로 이어져 그 커플의 동선을 그대로 따라갈 수 있습니다.</p></li>
+      <li class="rv"><b>커플 단위의 공간</b><p>개인이 아닌 커플 단위로 코스, 기록, 일정이 쌓여 둘이 함께 쓰는 하나의 공간이 됩니다.</p></li>
     </ol>
   </section>
 
@@ -1564,7 +1558,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <div class="cy-br-grid">
       <div class="cy-br-ph rv"><div class="cyp"><div class="cyp-scr cy-hs"><div class="cy-hs-icons"><i style="left:8.5%;top:14%;--c:#ffd9e0"></i><i style="left:30%;top:14%;--c:#d8eef0"></i><i style="left:51.5%;top:14%;--c:#fff1c4"></i><i style="left:73%;top:14%;--c:#e4ddf7"></i><i style="left:8.5%;top:26%;--c:#dff1df"></i><i style="left:51.5%;top:26%;--c:#ffe3cf"></i><i style="left:73%;top:26%;--c:#d6e6fb"></i><i style="left:8.5%;top:38%;--c:#fbe0ea"></i><i style="left:30%;top:38%;--c:#e8f4e9"></i><i style="left:51.5%;top:38%;--c:#f3e7d6"></i><img class="cy-hs-app" src="images/cy/app-icon-only.svg" alt="홈 화면의 커플여지도 앱 아이콘" loading="lazy"><b class="cy-hs-name">커플여지도</b><div class="cy-hs-dock"><i></i><i></i><i></i><i></i></div></div><i class="cy-tap cy-hs-tap"></i><div class="cy-spl"><img src="images/cy/splash-clean.svg" alt="커플여지도 스플래시 화면" loading="lazy"><img class="cy-beat" src="images/cy/logo.svg" alt="" loading="lazy"></div></div><img class="cyp-frm" src="images/dl/frame2.png" alt=""></div><span>Splash</span></div>
       <div class="cy-br-mid">
-        <figure class="cy-br-t rv"><img src="images/cy/app-icon.svg" alt="커플여지도 앱 아이콘" loading="lazy"><figcaption>App Icon</figcaption></figure>
+        <figure class="cy-br-t rv"><img class="cy-br-app" src="images/cy/app-icon-tile.svg" alt="커플여지도 앱 아이콘" loading="lazy"><figcaption>App Icon</figcaption></figure>
         <figure class="cy-br-t rv"><img class="cy-br-logo" src="images/cy/logo.svg" alt="커플여지도 로고: 하트 모양 지도와 위치 핀" loading="lazy"><figcaption>Logo</figcaption></figure>
       </div>
       <figure class="cy-br-ic rv"><img src="images/cy/icons.svg" alt="커플여지도 아이콘 세트: 탭바, 이동수단, 장소 카테고리 아이콘" loading="lazy"><figcaption>Icon Set · 64px grid</figcaption></figure>
@@ -1577,10 +1571,10 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <h2 class="rv">포근하고 아기자기한 커플 다이어리처럼</h2>
     <p class="cy-d cy-ds-d rv">둥근 형태와 파스텔 컬러를 일관되게 썼습니다. 핑크를 메인으로 서브 · 배경 · 텍스트 컬러를 역할별로 정리하고, 전체를 쨍하지 않은 파스텔 톤으로 통일했습니다.</p>
     <div class="cy-pal rv">
-      <div class="cy-pal-g"><p>Main</p><div class="cy-sw cy-sw1"><span style="--c:#F09FAF"><b>핑크</b>#F09FAF<small>활성 탭, 기본 버튼, 기본 코스 컬러</small></span></div></div>
-      <div class="cy-pal-g"><p>Sub · 커플 컬러</p><div class="cy-sw cy-sw4"><span style="--c:#9CD5DC;--t:#24545a"><b>민트</b>#9CD5DC<small>커플 컬러</small></span><span style="--c:#7CB9E7"><b>하늘</b>#7CB9E7<small>커플 컬러, 상대 기본 컬러</small></span><span style="--c:#FFEE9E;--t:#6b5a12"><b>노랑</b>#FFEE9E<small>커플 컬러</small></span><span style="--c:#C4E5F8;--t:#2d5a78"><b>연하늘</b>#C4E5F8<small>커플 컬러</small></span></div></div>
+      <div class="cy-pal-g"><p>Main</p><div class="cy-sw cy-sw4"><span style="--c:#F09FAF"><b>핑크</b>#F09FAF<small>활성 탭, 기본 버튼</small></span></div></div>
+      <div class="cy-pal-g"><p>Sub · 커플 컬러</p><div class="cy-sw cy-sw4"><span style="--c:#9CD5DC;--t:#24545a"><b>민트</b>#9CD5DC<small>커플 컬러</small></span><span style="--c:#7CB9E7"><b>하늘</b>#7CB9E7<small>커플 컬러</small></span><span style="--c:#FFEE9E;--t:#6b5a12"><b>노랑</b>#FFEE9E<small>커플 컬러</small></span><span style="--c:#C4E5F8;--t:#2d5a78"><b>연하늘</b>#C4E5F8<small>커플 컬러</small></span></div></div>
       <div class="cy-pal-g"><p>Background</p><div class="cy-sw cy-sw4"><span style="--c:#FFFFFF;--t:#111"><b>화이트</b>#FFFFFF<small>카드, 모달, 네비게이션</small></span><span style="--c:#FCFCFC;--t:#111"><b>오프화이트</b>#FCFCFC<small>기본 화면 배경</small></span><span style="--c:#F5F5F5;--t:#111"><b>연회색</b>#F5F5F5<small>보조 배경</small></span><span style="--c:#ECECEC;--t:#111"><b>회색</b>#ECECEC<small>비활성 버튼, 탭</small></span></div></div>
-      <div class="cy-pal-g"><p>Text · Alert</p><div class="cy-sw cy-sw5"><span style="--c:#1A1A1A"><b>제목</b>#1A1A1A<small>제목, 본문</small></span><span style="--c:#555555"><b>본문</b>#555555<small>본문</small></span><span style="--c:#888888"><b>설명</b>#888888<small>설명</small></span><span style="--c:#AAAAAA"><b>힌트</b>#AAAAAA<small>플레이스홀더</small></span><span style="--c:#E2695F"><b>레드</b>#E2695F<small>삭제, 연결 해제</small></span></div></div>
+      <div class="cy-pal-g"><p>Text · Alert</p><div class="cy-sw cy-sw4"><span style="--c:#1A1A1A"><b>제목</b>#1A1A1A<small>제목, 본문</small></span><span style="--c:#555555"><b>본문</b>#555555<small>본문</small></span><span style="--c:#888888"><b>설명</b>#888888<small>설명</small></span><span style="--c:#AAAAAA"><b>힌트</b>#AAAAAA<small>플레이스홀더</small></span><span style="--c:#E2695F"><b>레드</b>#E2695F<small>삭제, 연결 해제</small></span></div></div>
     </div>
     <div class="cy-ds-grid cy-ds-b">
       <div class="cy-type rv"><p class="cy-type-h">Font</p><b>DXYounghwa</b><p>손글씨 느낌의 DXYounghwa 하나를 화면 전체에 사용했습니다.</p><p class="cy-type-h" style="margin-top:22px">Radius</p><b>12px</b><p>버튼과 카드 모서리는 12px을 기본으로 둥글게 처리했습니다.</p></div>
@@ -1601,7 +1595,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 
   <section class="cy-sec cy-next">
     <p class="cy-k rv">Next Step</p>
-    <p class="cy-d rv">현재 주요 화면의 UI/UX를 완성해 Vercel에 배포했어요. 다음 단계로 Supabase 기반 백엔드(로그인, 커플 연결, 게시물 · 코스 저장, 사진 업로드)를 붙여 실제 커플들이 각자 가입해 쓸 수 있는 서비스로 확장할 예정이에요.</p>
+    <p class="cy-d rv">현재 주요 화면의 UI/UX를 완성해 Vercel에 배포했습니다. 다음 단계로 Supabase 기반 백엔드(로그인, 커플 연결, 게시물 · 코스 저장, 사진 업로드)를 붙여 실제 커플들이 각자 가입해 쓸 수 있는 서비스로 확장할 예정입니다.</p>
     <a class="cy-btn rv" href="https://coupleyeojido.vercel.app" target="_blank" rel="noopener">커플여지도 써보기 <span aria-hidden="true">↗</span></a>
   </section>
 </div>
