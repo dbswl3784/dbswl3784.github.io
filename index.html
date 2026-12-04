@@ -1133,8 +1133,12 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .mail-copy::after{content:"클릭하면 복사";position:absolute;left:50%;bottom:calc(100% + 8px);transform:translate(-50%,4px);padding:6px 10px;border-radius:8px;background:#0b0b0b;color:#fff;font-size:12px;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 .mail-copy:hover::after{opacity:1;transform:translate(-50%,0)}
 .mail-copy.copied::after{content:"복사되었습니다 ✓";opacity:1;transform:translate(-50%,0)}
-.ab-full .ab-clip{aspect-ratio:1992/1326!important}
+.ab-full .ab-clip{aspect-ratio:1992/1326!important;border-radius:0!important}
+.ab-full{margin-left:0!important;margin-right:0!important}
+.ab-full .ab-cap{padding-left:clamp(16px,1.4vw,20px);padding-right:clamp(16px,1.4vw,20px)}
 .ab-full .ab-clip img{height:100%!important;transform:none!important}
+.ab-full .ab-clip{border-radius:0!important;background:none!important;box-shadow:none!important}
+.ab-full .ab-clip img{border-radius:0!important}
 </style>
 </head>
 <body>
