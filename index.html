@@ -2083,5 +2083,10 @@ document.querySelectorAll('.mail-copy').forEach(function(a){
   });
 });
 </script>
+<script>
+// GoatCounter: also count project pages opened via #hash
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'/'+h,title:document.title})});
+</script>
+<script data-goatcounter="https://yoonji.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
