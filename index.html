@@ -1139,9 +1139,9 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .ab-full .ab-clip img{height:100%!important;transform:none!important}
 .ab-full .ab-clip{border-radius:0!important;background:none!important;box-shadow:none!important}
 .ab-full .ab-clip img{border-radius:0!important}
-.sy-three{max-width:1480px;margin:clamp(60px,7vw,110px) auto 0;padding:0 max(5vw,18px);box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,64px);align-items:end}
+.sy-three{max-width:1320px;margin:clamp(60px,7vw,110px) auto 0;padding:0 max(5vw,18px);box-sizing:border-box;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,6vw,100px) clamp(30px,6vw,110px);align-items:end}
 .sy-three figure{display:grid;gap:18px;justify-items:center}
-.sy-three img{width:100%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.12))}
+.sy-three img{width:min(100%,560px);filter:drop-shadow(0 18px 24px rgba(0,0,0,.12))}
 .sy-three figcaption,.sy-faces figcaption{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#888}
 @media (max-width:600px){.sy-three{grid-template-columns:1fr;gap:40px}}
 .sy-khint{margin:-8px 0 20px;font-size:13px;color:#888}
@@ -1231,8 +1231,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sy-cards img{width:100%;border-radius:clamp(8px,.9vw,14px);box-shadow:0 22px 40px rgba(0,0,0,.28);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*90ms)}
 .sy-cards img.on{transform:translateY(var(--o,0))}
 .sy-cards img:nth-child(3n+1){--o:28px}.sy-cards img:nth-child(3n){--o:-28px}
-.sy-cards img{position:relative;cursor:zoom-in}
-.sy-cards img:hover{transform:translateY(var(--o,0)) scale(1.28)!important;z-index:5;box-shadow:0 34px 60px rgba(0,0,0,.35);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s;transition-delay:0s}
+
 /* kiosk rows: navy cover left, screens slide out to the right */
 .sy-kio{margin-top:clamp(110px,13vw,190px)}
 .sy-krows{max-width:1320px;margin:0 auto;padding:0 max(5vw,18px);box-sizing:border-box;display:grid;gap:clamp(14px,1.8vw,24px)}
@@ -1638,9 +1637,10 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
       <figure class="sy-p rv"><img class="cover" src="images/sy/tote-cream.jpg" alt="아이보리 에코백에 건 아크릴 키링" loading="lazy"></figure>
     </div>
     <div class="sy-three">
-      <figure class="rv"><img src="images/sy/alu-2.webp" alt="알루미늄 사원증 키링 앞면" loading="lazy"><figcaption>Aluminum</figcaption></figure>
-      <figure class="rv"><img src="images/sy/acryl-1.webp" alt="아크릴 키링 뒷면, 우주 일러스트" loading="lazy"><figcaption>Acrylic · Back</figcaption></figure>
-      <figure class="rv"><img src="images/sy/acryl-2.webp" alt="아크릴 사원증 키링 앞면" loading="lazy"><figcaption>Acrylic · Front</figcaption></figure>
+      <figure class="rv"><img src="images/sy/alu-2.webp" alt="알루미늄 명함 키링 앞면" loading="lazy"><figcaption>Aluminum · Front</figcaption></figure>
+      <figure class="rv"><img src="images/sy/alu-1.webp" alt="알루미늄 명함 키링 뒷면, 사옥 일러스트" loading="lazy"><figcaption>Aluminum · Back</figcaption></figure>
+      <figure class="rv"><img src="images/sy/acryl-2.webp" alt="아크릴 명함 키링 앞면" loading="lazy"><figcaption>Acrylic · Front</figcaption></figure>
+      <figure class="rv"><img src="images/sy/acryl-1.webp" alt="아크릴 명함 키링 뒷면, 우주 일러스트" loading="lazy"><figcaption>Acrylic · Back</figcaption></figure>
     </div>
     <figure class="sy-wide sy-faces rv"><img src="images/sy/nfc-faces.jpg" alt="퍼포비 증명사진과 대각선 배경 컬러" loading="lazy"><figcaption>증명사진 배경에도 다이나믹 임팩트의 대각선을 적용했습니다.</figcaption></figure>
   </section>
@@ -1666,7 +1666,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
   <section class="sy-blk">
     <div class="sy-head sy-sec">
       <p class="sy-num rv">04</p>
-      <div><h2 class="rv">키캡 · USB</h2><p class="rv">회사원이 가장 많이 쓰는 단축키인 붙여넣기(Ctrl+V) · 복사(Ctrl+C) · 실행 취소(Ctrl+Z) 자리, ㅍ · ㅊ · ㅋ 자판에 퍼포비를 담은 키캡입니다. 함께 알 껍데기에서 나온 퍼포비 USB도 만들었습니다.</p></div>
+      <div><h2 class="rv">키캡 · USB</h2><p class="rv">회사원이 가장 많이 쓰는 단축키인 붙여넣기(Ctrl+V) · 복사(Ctrl+C) · 실행 취소(Ctrl+Z) 자리, ㅍ · ㅊ · ㅋ 자판에 퍼포비를 담은 키캡입니다.<br>함께 알 껍데기에서 나온 퍼포비 USB도 만들었습니다.</p></div>
     </div>
     <figure class="sy-full rv"><img src="images/sy/keyboard.jpg" alt="퍼포비 키캡을 끼운 키보드" loading="lazy"></figure>
     <div class="sy-pair sy-pair-sm">
