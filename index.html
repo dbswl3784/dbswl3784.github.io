@@ -1139,6 +1139,11 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .ab-full .ab-clip img{height:100%!important;transform:none!important}
 .ab-full .ab-clip{border-radius:0!important;background:none!important;box-shadow:none!important}
 .ab-full .ab-clip img{border-radius:0!important}
+.sy-three{max-width:1320px;margin:clamp(60px,7vw,110px) auto 0;padding:0 max(5vw,18px);box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,64px);align-items:end}
+.sy-three figure{display:grid;gap:18px;justify-items:center}
+.sy-three img{width:100%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.12))}
+.sy-three figcaption,.sy-faces figcaption{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#888}
+@media (max-width:600px){.sy-three{grid-template-columns:1fr;gap:40px}}
 /* ===== Samyang (tpl-sy) ===== */
 .sy{--lb:#222D77;--ink:#111;--og:#EEECE7;--lg:#DFE5EC;background:#fff;color:var(--ink);overflow-x:clip;padding-bottom:clamp(64px,8vw,120px)}
 .sy img{display:block;max-width:100%}
@@ -1148,18 +1153,18 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 /* hero: Dynamic Impact split */
 .sy-hero{position:relative;min-height:min(78vh,760px);display:flex;align-items:center;overflow:hidden;background:#d8d2d0}
 .sy-hero-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
-.sy-hero-di{position:absolute;inset:0;background:var(--lb);clip-path:polygon(0 0,58% 0,42% 100%,0 100%);transform-origin:left;animation:syDi 1.1s cubic-bezier(.7,0,.2,1) both}
+.sy-hero-di{position:absolute;inset:0;background:#fff;clip-path:polygon(0 0,58% 0,42% 100%,0 100%);transform-origin:left;animation:syDi 1.1s cubic-bezier(.7,0,.2,1) both}
 @keyframes syDi{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}}
-.sy-hero-txt{position:relative;z-index:1;padding:clamp(48px,7vw,110px) max(5vw,18px);color:#fff;max-width:44%}
-.sy-hero .sy-k{color:#1CE5FF}
-.sy-hero h1{margin:0 0 22px;font-size:clamp(40px,5.6vw,92px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
-.sy-lead{margin:0;font-size:clamp(15px,1.3vw,19px);line-height:1.7;opacity:.92}
-.sy-lead b{color:#E4FC12;font-weight:700}
+.sy-hero-txt{position:relative;z-index:1;padding:clamp(48px,7vw,110px) max(5vw,18px);color:var(--ink);max-width:44%}
+.sy-hero .sy-k{color:var(--lb)}
+.sy-hero h1{margin:0 0 22px;font-size:clamp(38px,5vw,80px);line-height:1.1;letter-spacing:-.035em;font-weight:700;color:var(--lb)}
+.sy-lead{margin:0;font-size:clamp(15px,1.2vw,18px);line-height:1.75;color:#555}
+.sy-lead b{color:var(--lb);font-weight:700}
 /* overview */
 .sy-ov{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:start;margin-top:clamp(80px,10vw,150px)}
 .sy-ov h2{margin:0 0 24px;font-size:clamp(26px,2.8vw,42px);line-height:1.3;letter-spacing:-.02em}
 .sy-ov p.rv{margin:0 0 14px;font-size:16px;line-height:1.85;color:#444}
-.sy-info{margin:0;padding:clamp(22px,2.6vw,34px);background:var(--og);display:grid;gap:14px}
+.sy-info{margin:0;padding:clamp(18px,2vw,26px) 0;border-top:1px solid #111;border-bottom:1px solid #ddd;display:grid;gap:14px}
 .sy-info div{display:grid;grid-template-columns:70px 1fr;font-size:14px;gap:10px}
 .sy-info dt{color:var(--lb);font-weight:700}
 .sy-info dd{margin:0;color:#333}
@@ -1182,33 +1187,30 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sy-head p.rv{margin:0;max-width:640px;font-size:16px;line-height:1.8;color:#444}
 /* left / white gutter / right */
 .sy-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,6vw,110px);padding:0 max(5vw,18px);max-width:1640px;margin:0 auto;box-sizing:border-box}
-.sy-p{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;position:relative}
-.sy-p img{max-width:78%;max-height:84%;object-fit:contain}
-.sy-p img.cover{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.sy-p{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;position:relative;background:#fff}
+.sy-p img{position:absolute;inset:0;margin:auto;max-width:82%;max-height:86%;width:auto;height:auto;object-fit:contain}
+.sy-p img.cover{position:static;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 .sy-pair-ph .sy-p{aspect-ratio:4/5}
 .sy-pair-ph .sy-p:first-child img{object-position:60% 50%}
 .sy-pair-ph .sy-p:last-child{margin-top:clamp(40px,9vw,160px)}
 .sy-pair-sm{margin-top:clamp(16px,2vw,28px)}
 .sy-pair-sm .sy-p{aspect-ratio:5/4}
-.sy-bg-g{background:var(--og)}
-.sy-bg-b{background:var(--lb)}
-.sy-bg-k{background:#0b0b0b}
-.sy-bg-w{background:var(--lg)}
-.sy-sheet{max-width:70%!important}
-.sy-wide{max-width:1320px;margin:clamp(16px,2vw,28px) auto 0;padding:clamp(30px,5vw,80px) 0;display:grid;place-items:center;box-sizing:border-box}
+.sy-bg-g,.sy-bg-b,.sy-bg-k,.sy-bg-w{background:#fff}
+.sy-sheet{max-width:74%!important}
+.sy-wide{max-width:1320px;margin:clamp(40px,5vw,80px) auto 0;padding:0;display:grid;place-items:center;box-sizing:border-box}
 .sy-blk>.sy-wide{width:calc(100% - 2*max(5vw,18px))}
-.sy-wide img{max-width:min(620px,56%)}
-.sy-faces{background:#fff;padding-top:clamp(40px,6vw,90px)}
+.sy-wide img{max-width:min(560px,46%)}
+.sy-faces{background:#fff;padding-top:clamp(20px,3vw,40px)}
 .sy-faces img{max-width:min(900px,90%)}
 .sy-faces figcaption{margin-top:16px;font-size:13px;color:#777}
-.sy-stage{position:relative;margin-top:clamp(16px,2vw,28px);background:var(--lb);aspect-ratio:16/8;overflow:hidden}
-.sy-stage img{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.sy-stage{position:relative;margin:clamp(40px,5vw,80px) auto 0;max-width:1320px;width:calc(100% - 2*max(5vw,18px));background:#fff;aspect-ratio:16/8;overflow:hidden}
+.sy-stage img{position:absolute;filter:drop-shadow(0 24px 30px rgba(0,0,0,.14))}
 .sy-st-a{width:46%;left:7%;top:14%;transform:rotate(-6deg)}
 .sy-st-b{width:56%;right:4%;bottom:10%;transform:rotate(4deg)}
 .sy-full{margin-top:0}
 .sy-full img{width:100%}
-.sy-kcap{max-width:46%!important}
-.sy-usb{max-height:78%!important}
+.sy-kcap{max-width:78%!important}
+.sy-usb{max-height:80%!important}
 /* Dynamic Impact section */
 .sy-di{position:relative;margin-top:clamp(110px,13vw,190px);background:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(70px,9vw,140px) max(5vw,18px);min-height:min(92vh,900px);box-sizing:border-box}
 .sy-di::before{content:"";position:absolute;inset:0;background:var(--lb);clip-path:polygon(64% 0,100% 0,100% 100%,36% 100%)}
@@ -1239,9 +1241,9 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sy-kr.on .sy-ks3 img,.sy-kr:hover .sy-ks3 img{transform:none;opacity:1}
 .sy-kr:hover .sy-ks3 img{transform:translateY(-6px)}
 /* kiosk device with blinking screens */
-.sy-kdev{max-width:1320px;margin:clamp(60px,8vw,120px) auto 0;padding:clamp(50px,7vw,100px) max(5vw,18px);box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center;background:var(--og)}
+.sy-kdev{max-width:1320px;margin:clamp(80px,10vw,150px) auto 0;padding:clamp(50px,6vw,90px) max(5vw,18px) 0;border-top:1px solid #e4e4e4;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center;background:#fff}
 .sy-kiosk{justify-self:center;width:min(340px,80%);display:flex;flex-direction:column;align-items:center}
-.sy-kbody{width:100%;background:#f7f7f7;border-radius:14px 14px 6px 6px;padding:7% 6% 6%;box-sizing:border-box;box-shadow:0 30px 60px rgba(0,0,0,.18),inset 0 0 0 1px #e2e2e2}
+.sy-kbody{width:100%;background:#fafafa;border-radius:14px 14px 6px 6px;padding:7% 6% 6%;box-sizing:border-box;box-shadow:0 30px 60px rgba(0,0,0,.18),inset 0 0 0 1px #e2e2e2}
 .sy-kbar{display:flex;justify-content:space-between;align-items:center;background:var(--lb);color:#fff;padding:6px 9px;font-size:10px;letter-spacing:.08em}
 .sy-kbar b{font-weight:800}
 .sy-kscr{position:relative;aspect-ratio:2161/3121;background:var(--lb);overflow:hidden}
@@ -1263,7 +1265,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
   .sy-hero{min-height:auto;flex-direction:column;align-items:stretch}
   .sy-hero-ph{position:relative;height:auto;aspect-ratio:16/10;order:2}
   .sy-hero-di{display:none}
-  .sy-hero-txt{max-width:none;background:var(--lb);order:1;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);padding-bottom:70px}
+  .sy-hero-txt{max-width:none;background:#fff;order:1;padding-bottom:36px}
   .sy-ov,.sy-di,.sy-kdev{grid-template-columns:1fr}
   .sy-col-main{grid-template-columns:1fr 1fr 1fr}
   .sy-col-ex{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -1627,7 +1629,6 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
       <figure class="sy-p sy-bg-g rv"><img src="images/sy/collage.webp" alt="퍼포비 스티커 콜라주" loading="lazy"></figure>
       <figure class="sy-p sy-bg-b rv"><img class="sy-sheet" src="images/sy/sheet-1.webp" alt="퍼포비 스티커 시트 1" loading="lazy"></figure>
     </div>
-    <figure class="sy-wide sy-bg-w rv"><img src="images/sy/sheet-2.webp" alt="퍼포비 스티커 시트 2" loading="lazy"></figure>
   </section>
 
   <section class="sy-blk">
@@ -1639,19 +1640,15 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
       <figure class="sy-p rv"><img class="cover" src="images/sy/tote-navy.jpg" alt="네이비 에코백에 건 알루미늄 사원증 키링" loading="lazy"></figure>
       <figure class="sy-p rv"><img class="cover" src="images/sy/tote-cream.jpg" alt="아이보리 에코백에 건 아크릴 키링" loading="lazy"></figure>
     </div>
-    <div class="sy-stage rv">
-      <img class="sy-st-a" src="images/sy/alu-2.webp" alt="알루미늄 사원증 키링 앞면" loading="lazy">
-      <img class="sy-st-b" src="images/sy/acryl-1.webp" alt="아크릴 키링 뒷면, 우주 일러스트" loading="lazy">
-    </div>
-    <div class="sy-pair sy-pair-sm">
-      <figure class="sy-p sy-bg-g rv"><img src="images/sy/acryl-2.webp" alt="아크릴 키링, 사옥 일러스트" loading="lazy"></figure>
-      <figure class="sy-p sy-bg-g rv"><img src="images/sy/alu-1.webp" alt="알루미늄 사원증 키링" loading="lazy"></figure>
+    <div class="sy-three">
+      <figure class="rv"><img src="images/sy/alu-2.webp" alt="알루미늄 사원증 키링 앞면" loading="lazy"><figcaption>Aluminum</figcaption></figure>
+      <figure class="rv"><img src="images/sy/acryl-1.webp" alt="아크릴 키링 뒷면, 우주 일러스트" loading="lazy"><figcaption>Acrylic · Back</figcaption></figure>
+      <figure class="rv"><img src="images/sy/acryl-2.webp" alt="아크릴 사원증 키링 앞면" loading="lazy"><figcaption>Acrylic · Front</figcaption></figure>
     </div>
     <figure class="sy-wide sy-faces rv"><img src="images/sy/nfc-faces.jpg" alt="퍼포비 증명사진과 대각선 배경 컬러" loading="lazy"><figcaption>증명사진 배경에도 다이나믹 임팩트의 대각선을 적용했습니다.</figcaption></figure>
   </section>
 
   <section class="sy-di">
-    <svg class="sy-di-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line class="rv" pathLength="100" x1="64" y1="0" x2="36" y2="100"/></svg>
     <div class="sy-di-txt">
       <p class="sy-num sy-num-w rv">03</p>
       <h2 class="rv">카드 스티커</h2>
@@ -1676,7 +1673,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     </div>
     <figure class="sy-full rv"><img src="images/sy/keyboard.jpg" alt="퍼포비 키캡을 끼운 키보드" loading="lazy"></figure>
     <div class="sy-pair sy-pair-sm">
-      <figure class="sy-p sy-bg-g rv"><img class="sy-kcap" src="images/sy/keycaps.webp" alt="퍼포비 키캡 도안 ㅍ ㅊ ㅋ" loading="lazy"></figure>
+      <figure class="sy-p sy-bg-g rv"><img class="sy-kcap" src="images/sy/keycaps-top.webp" alt="퍼포비 키캡 도안 ㅍ ㅊ ㅋ" loading="lazy"></figure>
       <figure class="sy-p sy-bg-k rv"><img class="sy-usb" src="images/sy/usb.webp" alt="퍼포비 USB" loading="lazy"></figure>
     </div>
   </section>
