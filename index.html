@@ -1139,6 +1139,149 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .ab-full .ab-clip img{height:100%!important;transform:none!important}
 .ab-full .ab-clip{border-radius:0!important;background:none!important;box-shadow:none!important}
 .ab-full .ab-clip img{border-radius:0!important}
+/* ===== Samyang (tpl-sy) ===== */
+.sy{--lb:#222D77;--ink:#111;--og:#EEECE7;--lg:#DFE5EC;background:#fff;color:var(--ink);overflow-x:clip;padding-bottom:clamp(64px,8vw,120px)}
+.sy img{display:block;max-width:100%}
+.sy figure{margin:0}
+.sy-k{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--lb)}
+.sy-sec{max-width:1320px;margin:0 auto;padding:0 max(5vw,18px);box-sizing:border-box}
+/* hero: Dynamic Impact split */
+.sy-hero{position:relative;min-height:min(78vh,760px);display:flex;align-items:center;overflow:hidden;background:#d8d2d0}
+.sy-hero-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.sy-hero-di{position:absolute;inset:0;background:var(--lb);clip-path:polygon(0 0,58% 0,42% 100%,0 100%);transform-origin:left;animation:syDi 1.1s cubic-bezier(.7,0,.2,1) both}
+@keyframes syDi{from{clip-path:polygon(0 0,0 0,0 100%,0 100%)}}
+.sy-hero-txt{position:relative;z-index:1;padding:clamp(48px,7vw,110px) max(5vw,18px);color:#fff;max-width:44%}
+.sy-hero .sy-k{color:#1CE5FF}
+.sy-hero h1{margin:0 0 22px;font-size:clamp(40px,5.6vw,92px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
+.sy-lead{margin:0;font-size:clamp(15px,1.3vw,19px);line-height:1.7;opacity:.92}
+.sy-lead b{color:#E4FC12;font-weight:700}
+/* overview */
+.sy-ov{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:start;margin-top:clamp(80px,10vw,150px)}
+.sy-ov h2{margin:0 0 24px;font-size:clamp(26px,2.8vw,42px);line-height:1.3;letter-spacing:-.02em}
+.sy-ov p.rv{margin:0 0 14px;font-size:16px;line-height:1.85;color:#444}
+.sy-info{margin:0;padding:clamp(22px,2.6vw,34px);background:var(--og);display:grid;gap:14px}
+.sy-info div{display:grid;grid-template-columns:70px 1fr;font-size:14px;gap:10px}
+.sy-info dt{color:var(--lb);font-weight:700}
+.sy-info dd{margin:0;color:#333}
+/* colors */
+.sy-colors{margin-top:clamp(80px,9vw,130px)}
+.sy-col-main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
+.sy-col-ex{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:10px}
+.sy-c{background:var(--c);color:var(--t);padding:18px 18px 16px;min-height:clamp(120px,12vw,190px);display:flex;flex-direction:column;justify-content:flex-end;gap:4px;box-sizing:border-box}
+.sy-col-ex .sy-c{min-height:clamp(80px,7vw,110px)}
+.sy-c-w{box-shadow:inset 0 0 0 1px #ddd}
+.sy-c b{font-size:15px;font-weight:700}
+.sy-c small{font-size:12px;opacity:.75}
+.sy-note{margin:16px 0 0;font-size:14px;color:#666}
+/* blocks */
+.sy-blk{margin-top:clamp(110px,13vw,190px)}
+.sy-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,48px);align-items:start;margin-bottom:clamp(32px,4vw,56px)}
+.sy-num{margin:0;font-size:clamp(48px,6vw,96px);font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--lb)}
+.sy-num-w{color:#fff}
+.sy-head h2{margin:6px 0 12px;font-size:clamp(26px,2.6vw,40px);letter-spacing:-.02em}
+.sy-head p.rv{margin:0;max-width:640px;font-size:16px;line-height:1.8;color:#444}
+/* left / white gutter / right */
+.sy-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,6vw,110px);padding:0 max(5vw,18px);max-width:1640px;margin:0 auto;box-sizing:border-box}
+.sy-p{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;position:relative}
+.sy-p img{max-width:78%;max-height:84%;object-fit:contain}
+.sy-p img.cover{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.sy-pair-ph .sy-p{aspect-ratio:4/5}
+.sy-pair-ph .sy-p:first-child img{object-position:60% 50%}
+.sy-pair-ph .sy-p:last-child{margin-top:clamp(40px,9vw,160px)}
+.sy-pair-sm{margin-top:clamp(16px,2vw,28px)}
+.sy-pair-sm .sy-p{aspect-ratio:5/4}
+.sy-bg-g{background:var(--og)}
+.sy-bg-b{background:var(--lb)}
+.sy-bg-k{background:#0b0b0b}
+.sy-bg-w{background:var(--lg)}
+.sy-sheet{max-width:70%!important}
+.sy-wide{max-width:1320px;margin:clamp(16px,2vw,28px) auto 0;padding:clamp(30px,5vw,80px) 0;display:grid;place-items:center;box-sizing:border-box}
+.sy-blk>.sy-wide{width:calc(100% - 2*max(5vw,18px))}
+.sy-wide img{max-width:min(620px,56%)}
+.sy-faces{background:#fff;padding-top:clamp(40px,6vw,90px)}
+.sy-faces img{max-width:min(900px,90%)}
+.sy-faces figcaption{margin-top:16px;font-size:13px;color:#777}
+.sy-stage{position:relative;margin-top:clamp(16px,2vw,28px);background:var(--lb);aspect-ratio:16/8;overflow:hidden}
+.sy-stage img{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.sy-st-a{width:46%;left:7%;top:14%;transform:rotate(-6deg)}
+.sy-st-b{width:56%;right:4%;bottom:10%;transform:rotate(4deg)}
+.sy-full{margin-top:0}
+.sy-full img{width:100%}
+.sy-kcap{max-width:46%!important}
+.sy-usb{max-height:78%!important}
+/* Dynamic Impact section */
+.sy-di{position:relative;margin-top:clamp(110px,13vw,190px);background:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(70px,9vw,140px) max(5vw,18px);min-height:min(92vh,900px);box-sizing:border-box}
+.sy-di::before{content:"";position:absolute;inset:0;background:var(--lb);clip-path:polygon(64% 0,100% 0,100% 100%,36% 100%)}
+.sy-di-line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.sy-di-line line{stroke:#1CE5FF;stroke-width:3;vector-effect:non-scaling-stroke;stroke-dasharray:100 100;stroke-dashoffset:100;transition:stroke-dashoffset 1.6s cubic-bezier(.6,0,.2,1);opacity:1!important;transform:none!important}
+.sy-di-line line.on{stroke-dashoffset:0}
+.sy-di-txt{position:relative;z-index:2;max-width:440px}
+.sy-di-txt .sy-num{color:var(--lb)}
+.sy-di-txt h2{margin:6px 0 18px;font-size:clamp(28px,3vw,46px);letter-spacing:-.02em}
+.sy-di-txt p.rv:not(.sy-k){margin:0 0 12px;font-size:16px;line-height:1.8;color:#444}
+.sy-di-txt b{color:var(--lb)}
+.sy-cards{position:relative;z-index:2;width:min(640px,100%);justify-self:center;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,60px) clamp(12px,1.6vw,24px);padding:40px 0}
+.sy-cards img{width:100%;border-radius:clamp(8px,.9vw,14px);box-shadow:0 22px 40px rgba(0,0,0,.28);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*90ms)}
+.sy-cards img.on{transform:translateY(var(--o,0))}
+.sy-cards img:nth-child(3n+1){--o:28px}.sy-cards img:nth-child(3n){--o:-28px}
+.sy-cards img:hover{transform:translateY(-10px) rotate(-2deg)!important;transition-delay:0s}
+/* kiosk rows: navy cover left, screens slide out to the right */
+.sy-kio{margin-top:clamp(110px,13vw,190px)}
+.sy-krows{max-width:1320px;margin:0 auto;padding:0 max(5vw,18px);box-sizing:border-box;display:grid;gap:clamp(14px,1.8vw,24px)}
+.sy-kr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,14px);position:relative;opacity:1!important;transform:none!important}
+.sy-kc{position:relative;z-index:2;background:var(--lb)}
+.sy-kc img{width:100%;aspect-ratio:2161/3121;object-fit:cover}
+.sy-kc figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;display:flex;gap:8px;align-items:baseline;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.25));opacity:0;transition:opacity .3s}
+.sy-kc figcaption b{color:#1CE5FF}
+.sy-kr:hover .sy-kc figcaption{opacity:1}
+.sy-ks3{grid-column:2/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:inherit;position:relative;z-index:1}
+.sy-ks3 img{width:100%;aspect-ratio:2161/3121;object-fit:cover;transform:translateX(calc(-100% * (var(--i)) - var(--i) * clamp(8px,1vw,14px)));opacity:0;transition:transform .9s cubic-bezier(.7,0,.2,1),opacity .35s;transition-delay:calc(var(--i)*110ms)}
+.sy-kr.on .sy-ks3 img,.sy-kr:hover .sy-ks3 img{transform:none;opacity:1}
+.sy-kr:hover .sy-ks3 img{transform:translateY(-6px)}
+/* kiosk device with blinking screens */
+.sy-kdev{max-width:1320px;margin:clamp(60px,8vw,120px) auto 0;padding:clamp(50px,7vw,100px) max(5vw,18px);box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center;background:var(--og)}
+.sy-kiosk{justify-self:center;width:min(340px,80%);display:flex;flex-direction:column;align-items:center}
+.sy-kbody{width:100%;background:#f7f7f7;border-radius:14px 14px 6px 6px;padding:7% 6% 6%;box-sizing:border-box;box-shadow:0 30px 60px rgba(0,0,0,.18),inset 0 0 0 1px #e2e2e2}
+.sy-kbar{display:flex;justify-content:space-between;align-items:center;background:var(--lb);color:#fff;padding:6px 9px;font-size:10px;letter-spacing:.08em}
+.sy-kbar b{font-weight:800}
+.sy-kscr{position:relative;aspect-ratio:2161/3121;background:var(--lb);overflow:hidden}
+.sy-kscr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.sy-kscr img.on{opacity:1}
+.sy-kscr::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.sy-kiosk.blink .sy-kscr::after{animation:sykb .36s steps(1,end)}
+@keyframes sykb{0%{opacity:.95}25%{opacity:0}50%{opacity:.8}75%,100%{opacity:0}}
+.sy-kname{margin-top:10px;font-size:10px;letter-spacing:.18em;color:#555;font-weight:700}
+.sy-kfoot{display:block;position:relative;width:22%;height:clamp(70px,9vw,130px);background:linear-gradient(90deg,#e9e9e9,#f8f8f8 45%,#e4e4e4);margin-top:8px}
+.sy-kfoot::after{content:"";position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);width:330%;height:10px;background:linear-gradient(#f4f4f4,#dcdcdc);border-radius:3px;box-shadow:0 14px 24px rgba(0,0,0,.12)}
+.sy-kside h3{margin:0 0 24px;font-size:clamp(22px,2.2vw,32px);line-height:1.35;letter-spacing:-.02em}
+.sy-kv{list-style:none;margin:0;padding:0;display:grid;border-top:1px solid #cfcfcf}
+.sy-kv li{display:flex;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid #cfcfcf;font-size:15px;color:#999;transition:color .3s,padding .3s}
+.sy-kv li b{font-size:12px;color:#bbb;transition:color .3s}
+.sy-kv li.on{color:var(--lb);font-weight:700;padding-left:10px}
+.sy-kv li.on b{color:var(--lb)}
+@media (max-width:900px){
+  .sy-hero{min-height:auto;flex-direction:column;align-items:stretch}
+  .sy-hero-ph{position:relative;height:auto;aspect-ratio:16/10;order:2}
+  .sy-hero-di{display:none}
+  .sy-hero-txt{max-width:none;background:var(--lb);order:1;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);padding-bottom:70px}
+  .sy-ov,.sy-di,.sy-kdev{grid-template-columns:1fr}
+  .sy-col-main{grid-template-columns:1fr 1fr 1fr}
+  .sy-col-ex{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sy-di::before{clip-path:polygon(100% 38%,100% 100%,0 100%,0 62%)}
+  .sy-di-line{display:none}
+  .sy-head{grid-template-columns:1fr;gap:6px}
+  .sy-stage{aspect-ratio:4/3}
+}
+@media (max-width:600px){
+  .sy-pair{grid-template-columns:1fr;gap:14px}
+  .sy-pair-ph .sy-p:last-child{margin-top:0}
+  .sy-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sy-kr{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+  .sy-ks3{gap:5px}
+  .sy-ks3 img{transform:translateX(calc(-100% * var(--i) - var(--i) * 5px))}
+  .sy-col-ex .sy-c b,.sy-col-main .sy-c b{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.sy-hero-di{animation:none}.sy-ks3 img{transform:none;opacity:1}}
 </style>
 </head>
 <body>
@@ -1431,6 +1574,163 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 </div>
 </template>
 
+<template id="tpl-sy">
+<div class="sy">
+  <header class="sy-hero">
+    <img class="sy-hero-ph" src="images/sy/laptop.jpg" alt="퍼포비 스티커를 붙인 노트북 목업">
+    <div class="sy-hero-di" aria-hidden="true"></div>
+    <div class="sy-hero-txt">
+      <p class="sy-k rv">BX · Character Merchandise</p>
+      <h1 id="dtitle" class="rv">삼양홀딩스<br>캐릭터 굿즈</h1>
+      <p class="sy-lead rv">사내 캐릭터 <b>퍼포비</b>로 만든 임직원 굿즈와<br>사내 키오스크 인재상 화면</p>
+    </div>
+  </header>
+
+  <section class="sy-sec sy-ov">
+    <div>
+      <p class="sy-k rv">Overview</p>
+      <h2 class="rv">일상에서 즐겁게 쓰는<br>삼양의 캐릭터 굿즈</h2>
+      <p class="rv">삼양홀딩스의 사내 캐릭터 퍼포비를 활용해 임직원용 굿즈를 기획하고 디자인했습니다. 캐릭터의 개성을 살린 키치한 그래픽 스타일로 스티커, 사원증 키링, 카드 스티커, 키캡 등 일상에서 즐겁게 쓸 수 있는 굿즈를 만들었습니다.</p>
+      <p class="rv">삼양 CI의 컬러와 다이나믹 임팩트를 바탕으로 굿즈 전반의 톤을 맞추고, 인재상 6가지를 담은 사내 키오스크 화면 24종까지 확장해 구성원에게 친근하고 유쾌한 브랜드 경험을 전달하고자 했습니다.</p>
+    </div>
+    <dl class="sy-info rv">
+      <div><dt>Team</dt><dd>삼양홀딩스 디자인팀 인턴</dd></div>
+      <div><dt>Role</dt><dd>굿즈 · 키오스크 화면 기획 및 디자인</dd></div>
+      <div><dt>Tools</dt><dd>Figma, Illustrator, Photoshop</dd></div>
+      <div><dt>Date</dt><dd>2026.05 – 2026.06</dd></div>
+    </dl>
+  </section>
+
+  <section class="sy-sec sy-colors">
+    <p class="sy-k rv">Color</p>
+    <div class="sy-col-main rv">
+      <div class="sy-c" style="--c:#222D77;--t:#fff"><b>Legacy Blue</b><small>PANTONE 2756 C</small></div>
+      <div class="sy-c" style="--c:#000;--t:#fff"><b>Black</b><small>PANTONE Black C</small></div>
+      <div class="sy-c sy-c-w" style="--c:#fff;--t:#111"><b>White</b><small>PANTONE White 000C</small></div>
+    </div>
+    <div class="sy-col-ex rv">
+      <div class="sy-c" style="--c:#6EE981;--t:#111"><b>Electric Green</b><small>2256 C</small></div>
+      <div class="sy-c" style="--c:#1CE5FF;--t:#111"><b>Electric Blue</b><small>311 C</small></div>
+      <div class="sy-c" style="--c:#E4FC12;--t:#111"><b>Electric Yellow</b><small>388 C</small></div>
+      <div class="sy-c" style="--c:#FFB400;--t:#111"><b>Electric Gold</b><small>123 C</small></div>
+      <div class="sy-c" style="--c:#FF5611;--t:#fff"><b>Electric Orange</b><small>1655 C</small></div>
+    </div>
+    <p class="sy-note rv">삼양 CI의 코퍼레이트 컬러(Legacy Blue · Black · White)를 기본으로, 익스프레시브 컬러 5가지를 포인트로 사용했습니다.</p>
+  </section>
+
+  <section class="sy-blk">
+    <div class="sy-head sy-sec">
+      <p class="sy-num rv">01</p>
+      <div><h2 class="rv">퍼포비 스티커</h2><p class="rv">Purpose · Wanted · Breaking News처럼 사내 슬로건과 키워드를 재치 있게 담은 스티커 시트입니다. 노트북, 텀블러처럼 매일 쓰는 물건에 붙여 캐릭터를 자연스럽게 노출하도록 했습니다.</p></div>
+    </div>
+    <div class="sy-pair">
+      <figure class="sy-p sy-bg-g rv"><img src="images/sy/collage.webp" alt="퍼포비 스티커 콜라주" loading="lazy"></figure>
+      <figure class="sy-p sy-bg-b rv"><img class="sy-sheet" src="images/sy/sheet-1.webp" alt="퍼포비 스티커 시트 1" loading="lazy"></figure>
+    </div>
+    <figure class="sy-wide sy-bg-w rv"><img src="images/sy/sheet-2.webp" alt="퍼포비 스티커 시트 2" loading="lazy"></figure>
+  </section>
+
+  <section class="sy-blk">
+    <div class="sy-head sy-sec">
+      <p class="sy-num rv">02</p>
+      <div><h2 class="rv">NFC 명함 태그 키링</h2><p class="rv">"SAMYANG SINCE 1924" 사원증을 모티브로 한 아크릴 · 알루미늄 키링입니다. 앞면에는 퍼포비 증명사진을, 뒷면에는 우주와 사옥을 배경으로 한 일러스트를 담았습니다.</p></div>
+    </div>
+    <div class="sy-pair sy-pair-ph">
+      <figure class="sy-p rv"><img class="cover" src="images/sy/tote-navy.jpg" alt="네이비 에코백에 건 알루미늄 사원증 키링" loading="lazy"></figure>
+      <figure class="sy-p rv"><img class="cover" src="images/sy/tote-cream.jpg" alt="아이보리 에코백에 건 아크릴 키링" loading="lazy"></figure>
+    </div>
+    <div class="sy-stage rv">
+      <img class="sy-st-a" src="images/sy/alu-2.webp" alt="알루미늄 사원증 키링 앞면" loading="lazy">
+      <img class="sy-st-b" src="images/sy/acryl-1.webp" alt="아크릴 키링 뒷면, 우주 일러스트" loading="lazy">
+    </div>
+    <div class="sy-pair sy-pair-sm">
+      <figure class="sy-p sy-bg-g rv"><img src="images/sy/acryl-2.webp" alt="아크릴 키링, 사옥 일러스트" loading="lazy"></figure>
+      <figure class="sy-p sy-bg-g rv"><img src="images/sy/alu-1.webp" alt="알루미늄 사원증 키링" loading="lazy"></figure>
+    </div>
+    <figure class="sy-wide sy-faces rv"><img src="images/sy/nfc-faces.jpg" alt="퍼포비 증명사진과 대각선 배경 컬러" loading="lazy"><figcaption>증명사진 배경에도 다이나믹 임팩트의 대각선을 적용했습니다.</figcaption></figure>
+  </section>
+
+  <section class="sy-di">
+    <svg class="sy-di-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line class="rv" pathLength="100" x1="64" y1="0" x2="36" y2="100"/></svg>
+    <div class="sy-di-txt">
+      <p class="sy-num sy-num-w rv">03</p>
+      <h2 class="rv">카드 스티커</h2>
+      <p class="sy-k rv">Dynamic Impact</p>
+      <p class="rv">삼양 CI의 핵심 그래픽인 <b>다이나믹 임팩트</b>는 로고의 'Y'에서 확장된 대각선으로 화면을 나누는 시각 언어입니다.</p>
+      <p class="rv">카드 스티커 6종은 이 대각선으로 화면을 분할해, 캐릭터 일러스트와 메탈릭 그라데이션을 한 장 안에서 역동적으로 대비시켰습니다.</p>
+    </div>
+    <div class="sy-cards">
+      <img class="rv" style="--i:0" src="images/sy/card-1.webp" alt="카드 스티커 1, 안전모 쓴 퍼포비" loading="lazy">
+      <img class="rv" style="--i:1" src="images/sy/card-2.webp" alt="카드 스티커 2, 우주와 지구" loading="lazy">
+      <img class="rv" style="--i:2" src="images/sy/card-3.webp" alt="카드 스티커 3, 오렌지 대각선" loading="lazy">
+      <img class="rv" style="--i:3" src="images/sy/card-4.webp" alt="카드 스티커 4, 골드" loading="lazy">
+      <img class="rv" style="--i:4" src="images/sy/card-5.webp" alt="카드 스티커 5, 실버" loading="lazy">
+      <img class="rv" style="--i:5" src="images/sy/card-6.webp" alt="카드 스티커 6, 블루" loading="lazy">
+    </div>
+  </section>
+
+  <section class="sy-blk">
+    <div class="sy-head sy-sec">
+      <p class="sy-num rv">04</p>
+      <div><h2 class="rv">키캡 · USB</h2><p class="rv">ㅍ · ㅊ · ㅋ 자판에 퍼포비가 자음과 함께 등장하는 키캡과, 알 껍데기에서 나온 퍼포비 USB입니다.</p></div>
+    </div>
+    <figure class="sy-full rv"><img src="images/sy/keyboard.jpg" alt="퍼포비 키캡을 끼운 키보드" loading="lazy"></figure>
+    <div class="sy-pair sy-pair-sm">
+      <figure class="sy-p sy-bg-g rv"><img class="sy-kcap" src="images/sy/keycaps.webp" alt="퍼포비 키캡 도안 ㅍ ㅊ ㅋ" loading="lazy"></figure>
+      <figure class="sy-p sy-bg-k rv"><img class="sy-usb" src="images/sy/usb.webp" alt="퍼포비 USB" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="sy-kio">
+    <div class="sy-head sy-sec">
+      <p class="sy-num rv">05</p>
+      <div><h2 class="rv">키오스크 인재상</h2><p class="rv">삼양의 인재상 6가지를 사내 키오스크 화면으로 풀어냈습니다. 네이비 표지로 인재상을 소개한 뒤, 이어지는 세 장의 화면에서 퍼포비가 각 인재상을 짧고 유쾌한 문장으로 보여줍니다.</p></div>
+    </div>
+    <div class="sy-krows">
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k1-0.jpg" alt="인재상 1 객관성과 전문성을 바탕으로 한 판단력 표지 화면" decoding="async"><figcaption><b>01</b>판단력</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k1-1.jpg" alt="판단력 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k1-2.jpg" alt="판단력 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k1-3.jpg" alt="판단력 키오스크 화면 3" decoding="async"></div>
+      </div>
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k2-0.jpg" alt="인재상 2 관행을 당연시 하지 않는 새로운 시각과 탐구심 표지 화면" decoding="async"><figcaption><b>02</b>탐구심</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k2-1.jpg" alt="탐구심 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k2-2.jpg" alt="탐구심 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k2-3.jpg" alt="탐구심 키오스크 화면 3" decoding="async"></div>
+      </div>
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k3-0.jpg" alt="인재상 3 실패를 두려워하지 않는 용기와 도전정신 표지 화면" decoding="async"><figcaption><b>03</b>용기와 도전정신</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k3-1.jpg" alt="용기와 도전정신 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k3-2.jpg" alt="용기와 도전정신 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k3-3.jpg" alt="용기와 도전정신 키오스크 화면 3" decoding="async"></div>
+      </div>
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k4-0.jpg" alt="인재상 4 끝까지 완수하는 책임의식 표지 화면" decoding="async"><figcaption><b>04</b>책임의식</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k4-1.jpg" alt="책임의식 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k4-2.jpg" alt="책임의식 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k4-3.jpg" alt="책임의식 키오스크 화면 3" decoding="async"></div>
+      </div>
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k5-0.jpg" alt="인재상 5 윤리와 원칙을 바탕으로 한 신뢰 표지 화면" decoding="async"><figcaption><b>05</b>신뢰</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k5-1.jpg" alt="신뢰 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k5-2.jpg" alt="신뢰 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k5-3.jpg" alt="신뢰 키오스크 화면 3" decoding="async"></div>
+      </div>
+      <div class="sy-kr rv">
+        <figure class="sy-kc"><img src="images/sy/k6-0.jpg" alt="인재상 6 공동의 Purpose를 향한 소통과 협력 표지 화면" decoding="async"><figcaption><b>06</b>소통과 협력</figcaption></figure>
+        <div class="sy-ks3"><img style="--i:1" src="images/sy/k6-1.jpg" alt="소통과 협력 키오스크 화면 1" decoding="async"><img style="--i:2" src="images/sy/k6-2.jpg" alt="소통과 협력 키오스크 화면 2" decoding="async"><img style="--i:3" src="images/sy/k6-3.jpg" alt="소통과 협력 키오스크 화면 3" decoding="async"></div>
+      </div>
+    </div>
+
+    <div class="sy-kdev">
+      <div class="sy-kiosk rv">
+        <div class="sy-kbody">
+          <div class="sy-kbar"><b>SAMYANG</b><span class="sy-clock"></span></div>
+          <div class="sy-kscr"><img data-v="1" src="images/sy/k1-0.jpg" alt="" decoding="async"><img data-v="1" src="images/sy/k1-1.jpg" alt="" decoding="async"><img data-v="1" src="images/sy/k1-2.jpg" alt="" decoding="async"><img data-v="1" src="images/sy/k1-3.jpg" alt="" decoding="async"><img data-v="2" src="images/sy/k2-0.jpg" alt="" decoding="async"><img data-v="2" src="images/sy/k2-1.jpg" alt="" decoding="async"><img data-v="2" src="images/sy/k2-2.jpg" alt="" decoding="async"><img data-v="2" src="images/sy/k2-3.jpg" alt="" decoding="async"><img data-v="3" src="images/sy/k3-0.jpg" alt="" decoding="async"><img data-v="3" src="images/sy/k3-1.jpg" alt="" decoding="async"><img data-v="3" src="images/sy/k3-2.jpg" alt="" decoding="async"><img data-v="3" src="images/sy/k3-3.jpg" alt="" decoding="async"><img data-v="4" src="images/sy/k4-0.jpg" alt="" decoding="async"><img data-v="4" src="images/sy/k4-1.jpg" alt="" decoding="async"><img data-v="4" src="images/sy/k4-2.jpg" alt="" decoding="async"><img data-v="4" src="images/sy/k4-3.jpg" alt="" decoding="async"><img data-v="5" src="images/sy/k5-0.jpg" alt="" decoding="async"><img data-v="5" src="images/sy/k5-1.jpg" alt="" decoding="async"><img data-v="5" src="images/sy/k5-2.jpg" alt="" decoding="async"><img data-v="5" src="images/sy/k5-3.jpg" alt="" decoding="async"><img data-v="6" src="images/sy/k6-0.jpg" alt="" decoding="async"><img data-v="6" src="images/sy/k6-1.jpg" alt="" decoding="async"><img data-v="6" src="images/sy/k6-2.jpg" alt="" decoding="async"><img data-v="6" src="images/sy/k6-3.jpg" alt="" decoding="async"></div>
+        </div>
+        <span class="sy-kname">B49 GUARDIAN</span>
+        <span class="sy-kfoot" aria-hidden="true"></span>
+      </div>
+      <div class="sy-kside">
+        <p class="sy-k rv">On Kiosk</p>
+        <h3 class="rv">로비 키오스크에서<br>화면이 바뀌며 노출됩니다</h3>
+        <ol class="sy-kv rv"><li data-v="1"><b>01</b>판단력</li><li data-v="2"><b>02</b>탐구심</li><li data-v="3"><b>03</b>용기와 도전정신</li><li data-v="4"><b>04</b>책임의식</li><li data-v="5"><b>05</b>신뢰</li><li data-v="6"><b>06</b>소통과 협력</li></ol>
+      </div>
+    </div>
+  </section>
+</div>
+</template>
 <template id="tpl-cy">
 <div class="cy">
   <header class="cy-hero">
@@ -1841,7 +2141,7 @@ const P = [
   {id:'armbarlock', custom:'armbar', hv:{bg:'#ffffff',fg:'#fff'}, th:{main:'images/th-armbar.jpg', hover:'images/th-armbar-hover.jpg'}, cat:'BX', title:'ARMBARLOCK', ko:'암바락', sub:'비주류 무도 용품 편집숍', year:'2026', date:'2026.05 – 2026.06', team:'Solo Project', role:'브랜드 기획 · 디자인', tools:'Figma, Illustrator, Photoshop', img:'images/armbarlock.jpg', pos:'50% 50%',
    ov:['주짓수 도복의 띠 매듭에서 착안해 주짓수 용품 브랜드 ARMBARLOCK의 브랜드 아이덴티티를 기획하고 디자인했습니다. 암바(Armbar)와 락(Lock)의 의미를 결합한 네이밍을 시작으로, 띠 매듭을 기하학적으로 재해석한 로고와 심볼을 만들었습니다.','구조적이고 강인한 이미지를 전달하는 타이포그래피와 그래픽 요소를 개발하고, 명함과 패키지 등 다양한 매체에 적용해 일관된 브랜드 경험을 구축했습니다.'],
    slides:[2,3,4,5,6]},
-  {id:'samyang', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{main:'images/th-samyang.jpg', hover:'images/th-samyang-hover.jpg'}, cat:'BX', title:'삼양홀딩스 캐릭터 굿즈', ko:'Samyang Holdings', sub:'사내 캐릭터 퍼포비를 활용한 임직원 굿즈', year:'2026', date:'2026.05 – 2026.06', team:'삼양홀딩스 디자인팀 인턴', role:'굿즈 · 키오스크 화면 기획 및 디자인', tools:'Figma, Illustrator, Photoshop', img:'images/samyang.jpg', pos:'50% 50%',
+  {id:'samyang', custom:'sy', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{main:'images/th-samyang.jpg', hover:'images/th-samyang-hover.jpg'}, cat:'BX', title:'삼양홀딩스 캐릭터 굿즈', ko:'Samyang Holdings', sub:'사내 캐릭터 퍼포비를 활용한 임직원 굿즈', year:'2026', date:'2026.05 – 2026.06', team:'삼양홀딩스 디자인팀 인턴', role:'굿즈 · 키오스크 화면 기획 및 디자인', tools:'Figma, Illustrator, Photoshop', img:'images/samyang.jpg', pos:'50% 50%',
    ov:['삼양홀딩스의 사내 캐릭터를 활용해 임직원용 굿즈를 기획하고 디자인했습니다. 캐릭터의 개성을 살린 키치한 그래픽 스타일로 스티커, 사원증 키링, 키캡 등 일상에서 즐겁게 쓸 수 있는 굿즈를 만들었습니다.','사내 키오스크 인재상 화면 15종까지 확장해, 구성원에게 친근하고 유쾌한 브랜드 경험을 전달하고 소속감을 높이고자 했습니다.'],
    slides:[7,8,9,10,11,12,13]},
   {id:'eyebrow', hv:{bg:'#ffffff',fg:'#fff'}, th:{same:true}, cat:'VIDEO', title:'단편영화 〈눈썹그녀〉', ko:'Short Film', sub:'눈썹을 주제로 한 2분 분량의 초단편 영화', year:'2024', date:'2024.04 – 2024.05', team:'연합동아리 모라두', role:'Film Director & Video Producer', tools:'Premiere Pro', img:'images/eyebrow.jpg', pos:'50% 50%', yt:'https://youtu.be/auxJvv7I-5Q',
@@ -2044,6 +2344,15 @@ function startMotion(){
     abPar = () => { const vh = innerHeight; ap.forEach(el => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; const c = Math.max(-.65, Math.min(.65, (r.top + r.height/2 - vh/2) / vh)); el.style.transform = `translateY(${(-6.9 + c*10).toFixed(2)}%)`; }); };
     detail.addEventListener('scroll', abPar, {passive:true}); abPar();
   }
+  // Samyang kiosk: blinking screen changes + clock
+  detail.querySelectorAll('.sy-kiosk').forEach(k => {
+    const imgs = [...k.querySelectorAll('.sy-kscr img')], tags = [...detail.querySelectorAll('.sy-kv li')], ck = k.querySelector('.sy-clock'); let i = 0;
+    const paint = () => { imgs.forEach((im, j) => im.classList.toggle('on', j === i)); const v = imgs[i].dataset.v; tags.forEach(t => t.classList.toggle('on', t.dataset.v === v)); };
+    const step = () => { k.classList.remove('blink'); void k.offsetWidth; k.classList.add('blink'); setTimeout(paint, 90); };
+    paint();
+    if (!still()) timers.push(setInterval(() => { i = (i + 1) % imgs.length; step(); }, 1700));
+    if (ck) { const f = () => { const d = new Date(), z = n => String(n).padStart(2,'0'); ck.textContent = `${d.getFullYear()}.${z(d.getMonth()+1)}.${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`; }; f(); timers.push(setInterval(f, 15000)); }
+  });
   // marquee: duplicate the set so the loop is seamless
   detail.querySelectorAll('.mq-row').forEach(r => { const s = r.querySelector('.mq-set'); if (s && r.children.length === 1) { const c = s.cloneNode(true); c.setAttribute('aria-hidden', 'true'); r.appendChild(c); } });
   // light parallax
