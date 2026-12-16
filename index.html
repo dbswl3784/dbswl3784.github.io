@@ -1221,7 +1221,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sy-full{margin-top:0}
 .sy-full img{width:100%}
 .sy-kcap{max-width:78%!important}
-.sy-usb{max-height:80%!important}
+.sy-solo{grid-template-columns:1fr;max-width:1100px}.sy-solo .sy-p{aspect-ratio:16/7}
 /* Dynamic Impact section */
 .sy-di{position:relative;margin-top:clamp(110px,13vw,190px);background:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(70px,9vw,140px) max(5vw,18px);min-height:min(92vh,900px);box-sizing:border-box}
 .sy-di::before{content:"";position:absolute;inset:0;background:var(--lb);clip-path:polygon(64% 0,100% 0,100% 100%,36% 100%)}
@@ -1643,7 +1643,7 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
   <section class="sy-sec sy-ov">
     <div>
       <p class="sy-k rv">Overview</p>
-      <h2 class="rv">일상에서 즐겁게 쓰는<br>삼양의 캐릭터 굿즈</h2>
+      <h2 class="rv">사내 캐릭터를 사용한<br>임직원 굿즈</h2>
       <p class="rv">삼양홀딩스의 사내 캐릭터 퍼포비를 활용해 임직원용 굿즈를 기획하고 디자인했습니다. 캐릭터의 개성을 살린 키치한 그래픽 스타일로 스티커, 사원증 키링, 카드 스티커, 키캡 등 일상에서 즐겁게 쓸 수 있는 굿즈를 만들었습니다.</p>
       <p class="rv">삼양 CI의 컬러와 다이나믹 임팩트를 바탕으로 굿즈 전반의 톤을 맞추고, 인재상 6가지를 담은 사내 키오스크 화면 24종까지 확장해 구성원에게 친근하고 유쾌한 브랜드 경험을 전달하고자 했습니다.</p>
     </div>
@@ -1719,12 +1719,11 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
   <section class="sy-blk">
     <div class="sy-head sy-sec">
       <p class="sy-num rv">04</p>
-      <div><h2 class="rv">키캡 · USB</h2><p class="rv">회사원이 가장 많이 쓰는 단축키인 붙여넣기(Ctrl+V) · 복사(Ctrl+C) · 실행 취소(Ctrl+Z) 자리, ㅍ · ㅊ · ㅋ 자판에 퍼포비를 담은 키캡입니다.<br>알껍데기를 달고 있는 퍼포비의 특성을 활용하여 USB를 만들었습니다.</p></div>
+      <div><h2 class="rv">키캡</h2><p class="rv">회사원이 가장 많이 쓰는 단축키인 붙여넣기(Ctrl+V) · 복사(Ctrl+C) · 실행 취소(Ctrl+Z) 자리, ㅍ · ㅊ · ㅋ 자판에 퍼포비를 담은 키캡입니다.</p></div>
     </div>
     <figure class="sy-full rv"><img src="images/sy/keyboard.jpg" alt="퍼포비 키캡을 끼운 키보드" loading="lazy"></figure>
-    <div class="sy-pair sy-pair-sm">
+    <div class="sy-pair sy-pair-sm sy-solo">
       <figure class="sy-p sy-bg-g rv"><img class="sy-kcap" src="images/sy/keycaps-top.webp" alt="퍼포비 키캡 도안 ㅍ ㅊ ㅋ" loading="lazy"></figure>
-      <figure class="sy-p sy-bg-k rv"><img class="sy-usb" src="images/sy/usb.webp" alt="퍼포비 USB" loading="lazy"></figure>
     </div>
   </section>
 
