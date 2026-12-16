@@ -1312,6 +1312,25 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .dl-hero>.dl-mini,.dl-hero>.dl-cover{max-width:1680px;margin-left:auto;margin-right:auto}
 .dl>section:not(.mq){max-width:1680px!important}
 .dl>.rs,.dl>.gs{width:calc(100% - 2*max(4vw,18px))!important}
+/* Di-LECT research tidy + bigger goal statement */
+@media (min-width:1001px){
+  .dl>.rs .rs-persona{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:3em;align-items:center}
+  .dl>.rs .rs-who{grid-template-columns:7.4em minmax(0,1fr);align-items:center;justify-items:stretch;gap:1.4em}
+  .dl>.rs .rs-who img{width:100%}
+  .dl>.rs .rs-persona .rs-dl{grid-column:2;grid-row:1/span 3;align-self:center;padding-left:3em;border-left:1px solid rgba(72,122,255,.35)}
+  .dl>.rs .rs-bg{grid-template-columns:minmax(0,24em) 13em;justify-content:center;column-gap:clamp(3em,6vw,7em)}
+  .dl>.rs .rs-legend{max-width:none}
+  .dl>.rs .pie{justify-self:center;width:13em}
+}
+.dl>.rs .gs-in{margin-top:clamp(9em,12vw,14em);padding-bottom:clamp(5em,7vw,9em)}
+.dl>.rs .gs-title{font-size:2.6em;margin:1.2em 0 1.8em}
+.dl>.rs .rs-tag.inl{font-size:1.2em;padding:.5em 1.6em}
+.dl>.rs .gs-cols{max-width:80em;gap:3em}
+.dl>.rs .gs-pain{font-size:1.3em;height:5.6em;padding-top:1.1em}
+.dl>.rs .gs-card h3{font-size:1.45em;padding:.8em}
+.dl>.rs .gs-card p{font-size:1.1em;padding:1.6em 1.2em 1.9em}
+@media (max-width:760px){.dl>.rs .gs-title{font-size:1.9em}.dl>.rs .gs-pain{height:auto;padding:1em 0}}
+.dl>.rs .gs-col{height:100%}.dl>.rs .gs-card{flex:1}
 </style>
 </head>
 <body>
