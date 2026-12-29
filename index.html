@@ -2177,12 +2177,18 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 <script>
 {
 const CATS = [
-  {id:'UIUX', label:'UI/UX'},
-  {id:'BX', label:'BX'},
+  {id:'CONTENT', label:'Content'},
   {id:'VIDEO', label:'Video'},
-  {id:'CONTENT', label:'Content'}
+  {id:'UIUX', label:'UI/UX'},
+  {id:'BX', label:'BX'}
 ];
 const P = [
+  {id:'sk-careers', custom:'sk', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{kind:'card', card:'images/th-sk-card.webp'}, cat:'CONTENT', title:'SK커리어스에디터', ko:'SK Careers Editor', sub:'SK커리어스에디터 21기 취재기자', year:'2025', date:'2025.04 – 2025.06', team:'Team Project', role:'Content Planner & Video Producer · 출연', tools:'After Effects, Premiere Pro', img:'images/sk.jpg', pos:'50% 50%', yt:'https://youtu.be/va_fGuKOzTE',
+   ov:['SK커리어스에디터 21기로 활동하며, 22기 모집을 앞두고 활동의 장점을 소개하기 위해 제작한 홍보 영상입니다. 취업 준비에 어려움을 겪는 대학생의 모습으로 시작해, SKCE 활동으로 다양한 경험을 쌓고 성장하는 과정을 스토리텔링으로 구성했습니다.','완성된 영상은 SK커리어스 공식 유튜브 채널에 업로드되었습니다.']},
+  {id:'eyebrow', hv:{bg:'#ffffff',fg:'#fff'}, th:{same:true}, cat:'VIDEO', title:'단편영화 〈눈썹그녀〉', ko:'Short Film', sub:'눈썹을 주제로 한 2분 분량의 초단편 영화', year:'2024', date:'2024.04 – 2024.05', team:'연합동아리 모라두', role:'Film Director & Video Producer', tools:'Premiere Pro', img:'images/eyebrow.jpg', pos:'50% 50%', yt:'https://youtu.be/auxJvv7I-5Q',
+   ov:['영화 제작 연합동아리 모라두(MORADO)에서 만든 약 2분 분량의 초단편 영화로, 거짓말을 할 때마다 눈썹이 꿈틀거리는 독특한 습관을 소재로 한 작품입니다.','연인 사이의 일상적인 대화를 화면 분위기로 느낄 수 있게 연출했으며, 완성 후 군산개복단편영화제에 출품했습니다.']},
+  {id:'motion', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{same:true}, cat:'VIDEO', title:'자기소개 모션그래픽', ko:'Motion Graphic', sub:'나를 소개하는 키네틱 타이포그래피 영상', year:'2024', date:'2024.04 – 2024.06', team:'Solo Project', role:'모션 디자인', tools:'After Effects', img:'images/motion.jpg', pos:'50% 50%', yt:'https://youtu.be/oVAwsQHYc2s',
+   ov:['\'나\'를 주제로 한 자기소개 타이포그래피 영상입니다. 플러그인 없이 키프레임만으로 움직임을 만들고, 매트 소스와 마스크, 3D 카메라로 글자가 뒤로 당겨지는 모션을 표현했습니다.','\'작은 키\'와 \'넘치는 열정\'을 키워드로 스토리라인을 짜서 제작자의 에너지를 담아냈습니다.']},
   {id:'coupleyeojido', custom:'cy', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{main:'images/th-cy.jpg', hover:'images/th-cy-hover.jpg'}, cat:'UIUX', title:'커플여지도', ko:'Couple Yeojido', sub:'커플 데이트 코스 공유 · 기록 플랫폼', year:'2026', date:'2026.09 – 2026.11', team:'Solo Project', role:'', tools:'Figma, Adobe Illustrator, Claude', img:'images/th-cy.jpg', pos:'50% 50%', ov:[]},
   {id:'dilect', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{kind:'float', main:'images/th-dilect-bg.jpg', float:'images/th-dilect-phones.webp', hover:'images/th-dilect-hover.jpg'}, cat:'UIUX', title:'Di-LECT', ko:'다이렉트', sub:'취업 준비생을 위한 강연 · 1:1 멘토링 매칭 앱', year:'2024', date:'2024.03 – 2024.06', team:'Team Project', role:'Prototyping Lead & UX/UI Designer', tools:'Figma, Illustrator, Photoshop', img:'images/dilect.jpg', pos:'50% 50%',
    ov:['취업 정보는 넘치지만 정작 나에게 맞는 정보를 찾지 못해 방황하는 대학생과 취준생을 위한 맞춤형 강연 및 1:1 현직자 멘토링 플랫폼입니다.','설문과 인터뷰로 "내 상황에 맞는 정보 부족", "현직자와 소통할 창구 부재", "불필요한 정보 과다"라는 세 가지 페인 포인트를 도출하고, 맞춤형 추천 · 1:1 멘토링 · 강연 관리 기능으로 풀어냈습니다. 정보 구조, 디자인 시스템, 비즈니스 모델까지 설계했습니다.'],
@@ -2192,13 +2198,7 @@ const P = [
    slides:[2,3,4,5,6]},
   {id:'samyang', custom:'sy', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{main:'images/th-samyang.jpg', hover:'images/th-samyang-hover.jpg'}, cat:'BX', title:'삼양홀딩스 캐릭터 굿즈', ko:'Samyang Holdings', sub:'사내 캐릭터 퍼포비를 활용한 임직원 굿즈', year:'2026', date:'2026.05 – 2026.06', team:'Solo Project', role:'굿즈 · 키오스크 화면 기획 및 디자인', tools:'Figma, Adobe Illustrator, Adobe Photoshop, Midjourney', img:'images/samyang.jpg', pos:'50% 50%',
    ov:['삼양홀딩스의 사내 캐릭터를 활용해 임직원용 굿즈를 기획하고 디자인했습니다. 캐릭터의 개성을 살린 키치한 그래픽 스타일로 스티커, 사원증 키링, 키캡 등 일상에서 즐겁게 쓸 수 있는 굿즈를 만들었습니다.','사내 키오스크 인재상 화면 15종까지 확장해, 구성원에게 친근하고 유쾌한 브랜드 경험을 전달하고 소속감을 높이고자 했습니다.'],
-   slides:[7,8,9,10,11,12,13]},
-  {id:'eyebrow', hv:{bg:'#ffffff',fg:'#fff'}, th:{same:true}, cat:'VIDEO', title:'단편영화 〈눈썹그녀〉', ko:'Short Film', sub:'눈썹을 주제로 한 2분 분량의 초단편 영화', year:'2024', date:'2024.04 – 2024.05', team:'연합동아리 모라두', role:'Film Director & Video Producer', tools:'Premiere Pro', img:'images/eyebrow.jpg', pos:'50% 50%', yt:'https://youtu.be/auxJvv7I-5Q',
-   ov:['영화 제작 연합동아리 모라두(MORADO)에서 만든 약 2분 분량의 초단편 영화로, 거짓말을 할 때마다 눈썹이 꿈틀거리는 독특한 습관을 소재로 한 작품입니다.','연인 사이의 일상적인 대화를 화면 분위기로 느낄 수 있게 연출했으며, 완성 후 군산개복단편영화제에 출품했습니다.']},
-  {id:'motion', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{same:true}, cat:'VIDEO', title:'자기소개 모션그래픽', ko:'Motion Graphic', sub:'나를 소개하는 키네틱 타이포그래피 영상', year:'2024', date:'2024.04 – 2024.06', team:'Solo Project', role:'모션 디자인', tools:'After Effects', img:'images/motion.jpg', pos:'50% 50%', yt:'https://youtu.be/oVAwsQHYc2s',
-   ov:['\'나\'를 주제로 한 자기소개 타이포그래피 영상입니다. 플러그인 없이 키프레임만으로 움직임을 만들고, 매트 소스와 마스크, 3D 카메라로 글자가 뒤로 당겨지는 모션을 표현했습니다.','\'작은 키\'와 \'넘치는 열정\'을 키워드로 스토리라인을 짜서 제작자의 에너지를 담아냈습니다.']},
-  {id:'sk-careers', custom:'sk', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{kind:'card', card:'images/th-sk-card.webp'}, cat:'CONTENT', title:'SK커리어스에디터', ko:'SK Careers Editor', sub:'SK커리어스에디터 21기 취재기자', year:'2025', date:'2025.04 – 2025.06', team:'Team Project', role:'Content Planner & Video Producer · 출연', tools:'After Effects, Premiere Pro', img:'images/sk.jpg', pos:'50% 50%', yt:'https://youtu.be/va_fGuKOzTE',
-   ov:['SK커리어스에디터 21기로 활동하며, 22기 모집을 앞두고 활동의 장점을 소개하기 위해 제작한 홍보 영상입니다. 취업 준비에 어려움을 겪는 대학생의 모습으로 시작해, SKCE 활동으로 다양한 경험을 쌓고 성장하는 과정을 스토리텔링으로 구성했습니다.','완성된 영상은 SK커리어스 공식 유튜브 채널에 업로드되었습니다.']}
+   slides:[7,8,9,10,11,12,13]}
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $ = id => document.getElementById(id);
