@@ -1122,6 +1122,21 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
 .sk-vids figure{margin:0}
 .sk-vids figcaption{margin-top:12px;font-size:14px;color:var(--gray)}
 @media (max-width:700px){.sk-vids{grid-template-columns:1fr}}
+.em-shorts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.em-longs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.em-shorts figure,.em-longs figure{margin:0}
+.em-shorts img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.em-longs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.em-shorts figcaption,.em-longs figcaption{margin-top:12px;font-size:15px;line-height:1.5;font-weight:600}
+.em-shorts figcaption small,.em-longs figcaption small{display:block;font-size:13px;font-weight:400;color:var(--gray)}
+.em-hero-img img{border-radius:16px}
+.emp .em-shorts .play{aspect-ratio:9/16}
+.emp .play img{opacity:.88}
+.emp .play:hover img{opacity:.65}
+.emp .play b{font-size:0;gap:0}
+.emp .play b::before{width:clamp(48px,4.6vw,64px)}
+.emp figcaption{color:var(--ink)}
+@media (max-width:700px){.em-longs{grid-template-columns:1fr;gap:32px}.em-shorts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);scroll-padding-inline:max(5vw,18px);gap:14px}.em-shorts figure{flex:0 0 68%;scroll-snap-align:start}}
 /* cy brand align */
 .cy-br-mid{grid-auto-rows:1fr}
 .cy-br-t{grid-template-rows:1fr auto!important;align-content:stretch!important}
@@ -1484,6 +1499,43 @@ a.post:hover b{text-decoration:underline;text-decoration-color:var(--lime);text-
     <div class="sk-vids">
       <figure class="rv"><a class="play" href="https://youtu.be/va_fGuKOzTE?t=0" target="_blank" rel="noopener"><img src="../images/sk.jpg" alt="SK커리어스에디터 홍보영상 장면" loading="lazy"><b>YouTube에서 영상 보기 ↗</b></a><figcaption>SK커리어스에디터 22기 모집 홍보영상</figcaption></figure>
       <figure class="rv"><a class="play" href="https://youtu.be/LcNxeobWvPo?t=0" target="_blank" rel="noopener"><img src="../images/sk-v2.jpg" alt="예비 SKCE 22기 필독서 영상 썸네일" loading="lazy"><b>YouTube에서 영상 보기 ↗</b></a><figcaption>예비 SKCE 22기 필독서 · 합격 꿀팁부터 지원 활동까지</figcaption></figure>
+    </div>
+  </section>
+</div>
+</template>
+<template id="tpl-em">
+<div class="skp emp">
+  <header class="sk-hero">
+    <div class="sk-hero-txt rv">
+      <span class="badge">Content · 2025</span>
+      <h1 id="dtitle">이마트 대학생 앰배서더</h1>
+      <p class="sk-sub">Emart Ambassador · 대점장 1기</p>
+      <p class="sk-lead">이마트 대학생 앰배서더 '대점장' 1기로 활동하며, '대덤당' 팀으로 쇼츠 23편과 롱폼 2편을 제작했습니다.<br>길거리 인터뷰, 마트 공감 상황극, 다큐 미니시리즈 등 다양한 형식으로 이마트를 소개했습니다.</p>
+      <p class="sk-lead">누적 조회수 <b>12.6만 회</b>를 기록했습니다.</p>
+      <dl class="info">
+        <div><dt>Period</dt><dd>2025.01 – 2025.07</dd></div>
+        <div><dt>Team</dt><dd>대덤당</dd></div>
+        <div><dt>Output</dt><dd>쇼츠 23편 · 롱폼 2편</dd></div>
+        <div><dt>Channel</dt><dd>이마트 LIVE (YouTube)</dd></div>
+      </dl>
+    </div>
+    <div class="sk-card em-hero-img rv"><img src="../images/em/party.jpg" alt="이마트 대학생 앰배서더 대덤당 팀 영상 썸네일"></div>
+  </header>
+
+  <section class="sk-video">
+    <h2 class="sk-h rv">Shorts</h2>
+    <div class="em-shorts">
+      <figure class="rv"><a class="play" href="https://youtube.com/shorts/rGGjWEEV7PI" target="_blank" rel="noopener"><img src="../images/em/street.jpg" alt="길거리 인터뷰 쇼츠 장면" loading="lazy"><b>YouTube에서 보기 ↗</b></a><figcaption>전 국민 이마트 추천템 릴레이<small>길거리 인터뷰</small></figcaption></figure>
+      <figure class="rv"><a class="play" href="https://youtube.com/shorts/fPIoGiIEPpM" target="_blank" rel="noopener"><img src="../images/em/tasting.jpg" alt="시식코너 상황극 쇼츠 장면" loading="lazy"><b>YouTube에서 보기 ↗</b></a><figcaption>우당탕탕 마트 공감, 시식코너 눈치보기 국룰<small>마트 공감 상황극</small></figcaption></figure>
+      <figure class="rv"><a class="play" href="https://youtube.com/shorts/Xu2HI6kZv8U" target="_blank" rel="noopener"><img src="../images/em/whale.jpg" alt="고래잇 챌린지 쇼츠 장면" loading="lazy"><b>YouTube에서 보기 ↗</b></a><figcaption>대덤당이 고래잇 페스타를 약속합니다<small>고래잇 챌린지</small></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sk-video">
+    <h2 class="sk-h rv">Long-form</h2>
+    <div class="em-longs">
+      <figure class="rv"><a class="play" href="https://youtu.be/4UTPOxECLX0" target="_blank" rel="noopener"><img src="../images/em/docu.jpg" alt="다큐 공시생 영상 타이틀 장면" loading="lazy"><b>YouTube에서 보기 ↗</b></a><figcaption>공부는 뒷전인 공시생, 오수지만 행복해요 1부<small>다큐 미니시리즈</small></figcaption></figure>
+      <figure class="rv"><a class="play" href="https://youtu.be/me60vTpYEPo" target="_blank" rel="noopener"><img src="../images/em/party.jpg" alt="고래잇과 홈 파티 영상 썸네일" loading="lazy"><b>YouTube에서 보기 ↗</b></a><figcaption>고래잇이 초대한 파티 갔다 온 썰 푼다<small>고래잇과 홈 파티</small></figcaption></figure>
     </div>
   </section>
 </div>
@@ -2186,6 +2238,7 @@ const CATS = [
 const P = [
   {id:'sk-careers', custom:'sk', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{kind:'card', card:'../images/th-sk-card.webp'}, cat:'CONTENT', title:'SK커리어스에디터', ko:'SK Careers Editor', sub:'SK커리어스에디터 21기 취재기자', year:'2025', date:'2025.04 – 2025.06', team:'Team Project', role:'Content Planner & Video Producer · 출연', tools:'After Effects, Premiere Pro', img:'../images/sk.jpg', pos:'50% 50%', yt:'https://youtu.be/va_fGuKOzTE',
    ov:['SK커리어스에디터 21기로 활동하며, 22기 모집을 앞두고 활동의 장점을 소개하기 위해 제작한 홍보 영상입니다. 취업 준비에 어려움을 겪는 대학생의 모습으로 시작해, SKCE 활동으로 다양한 경험을 쌓고 성장하는 과정을 스토리텔링으로 구성했습니다.','완성된 영상은 SK커리어스 공식 유튜브 채널에 업로드되었습니다.']},
+  {id:'emart', custom:'em', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{same:true}, cat:'CONTENT', title:'이마트 대학생 앰배서더', ko:'Emart Ambassador', sub:'대점장 1기 · 쇼츠 23편, 롱폼 2편 제작', year:'2025', date:'2025.01 – 2025.07', team:'대덤당', role:'영상 콘텐츠 제작', tools:'', img:'../images/em/party.jpg', pos:'50% 50%', ov:[]},
   {id:'eyebrow', hv:{bg:'#ffffff',fg:'#fff'}, th:{same:true}, cat:'VIDEO', title:'단편영화 〈눈썹그녀〉', ko:'Short Film', sub:'눈썹을 주제로 한 2분 분량의 초단편 영화', year:'2024', date:'2024.04 – 2024.05', team:'연합동아리 모라두', role:'Film Director & Video Producer', tools:'Premiere Pro', img:'../images/eyebrow.jpg', pos:'50% 50%', yt:'https://youtu.be/auxJvv7I-5Q',
    ov:['영화 제작 연합동아리 모라두(MORADO)에서 만든 약 2분 분량의 초단편 영화로, 거짓말을 할 때마다 눈썹이 꿈틀거리는 독특한 습관을 소재로 한 작품입니다.','연인 사이의 일상적인 대화를 화면 분위기로 느낄 수 있게 연출했으며, 완성 후 군산개복단편영화제에 출품했습니다.']},
   {id:'motion', hv:{bg:'#ffffff',fg:'#0b0b0b'}, th:{same:true}, cat:'VIDEO', title:'자기소개 모션그래픽', ko:'Motion Graphic', sub:'나를 소개하는 키네틱 타이포그래피 영상', year:'2024', date:'2024.04 – 2024.06', team:'Solo Project', role:'모션 디자인', tools:'After Effects', img:'../images/motion.jpg', pos:'50% 50%', yt:'https://youtu.be/oVAwsQHYc2s',
