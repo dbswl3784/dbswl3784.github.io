@@ -2200,6 +2200,13 @@ const P = [
    ov:['삼양홀딩스의 사내 캐릭터를 활용해 임직원용 굿즈를 기획하고 디자인했습니다. 캐릭터의 개성을 살린 키치한 그래픽 스타일로 스티커, 사원증 키링, 키캡 등 일상에서 즐겁게 쓸 수 있는 굿즈를 만들었습니다.','사내 키오스크 인재상 화면 15종까지 확장해, 구성원에게 친근하고 유쾌한 브랜드 경험을 전달하고 소속감을 높이고자 했습니다.'],
    slides:[7,8,9,10,11,12,13]}
 ];
+// variant links (/uxui/, /content/): put that field first
+const VAR = window.VARIANT || '';
+const ORD = {uxui:['UIUX','BX','CONTENT','VIDEO'], content:['CONTENT','VIDEO','BX','UIUX']}[VAR];
+if (ORD) {
+  CATS.sort((a,b) => ORD.indexOf(a.id) - ORD.indexOf(b.id));
+  P.sort((a,b) => ORD.indexOf(a.cat) - ORD.indexOf(b.cat));
+}
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $ = id => document.getElementById(id);
 const map = $('map'), wires = $('wires'), strip = $('strip'), detail = $('detail');
@@ -2443,7 +2450,7 @@ document.querySelectorAll('.mail-copy').forEach(function(a){
 </script>
 <script>
 // GoatCounter: also count project pages opened via #hash
-window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'/'+h,title:document.title})});
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'/'+(window.VARIANT?window.VARIANT+'/':'')+h,title:document.title})});
 </script>
 <script data-goatcounter="https://yoonji.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
